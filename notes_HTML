@@ -1,0 +1,33 @@
+
+
+<opening tag>content</closing tag>
+ini satu html tag
+
+contoh:
+<p>This is a paragraph</p>
+
+"heading"
+biasanya hanya digunakan untuk title
+h1,h2,..,h6
+<h7> dst.. akan kembali ke <p>
+
+"yang bisa diklik"
+<button>Click me</button>
+
+HTML Structure
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   [meta data] --> orang bisa searching dan web kita muncul, "SO", data kita dikumpulin di meta data
+   [website title]
+   [link tag]
+   [etc]
+</head>
+<body>
+   [html elements here]
+</body>
+</html>
+
+
+kenapa index.html karena ya itu seperti file penunjuk utama di html
+
