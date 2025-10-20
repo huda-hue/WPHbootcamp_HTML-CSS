@@ -6,12 +6,17 @@
     <title>Halaman Profil Saya</title>
     <style>
       .nomor,
-      .tingkat {
+      .tingkat,
+      .checklist {
         text-align: center;
       }
       th,
       td {
         padding: 5px 5px;
+      }
+      #box_form {
+        border: 0.5px solid grey;
+        width: 340px;
       }
     </style>
   </head>
@@ -20,6 +25,7 @@
       <h1>Profil Saya</h1>
     </header>
     <main>
+      <!-- Part 1 Tentang Saya -->
       <section>
         <h2>Tentang Saya</h2>
         <p>
@@ -32,6 +38,7 @@
         <h3>Image</h3>
         <img src="./assets/foto.jpeg" alt="foto_huda" width="300" />
       </section>
+      <!-- Part 2 Social Media -->
       <section>
         <h3>Social Media</h3>
         <ul type="square">
@@ -41,14 +48,15 @@
           </li>
         </ul>
       </section>
+      <!-- Part 3 Tabel Keahlian -->
       <section>
         <h3>Tabel Keahlian</h3>
         <table border="1">
-          <thead>
+          <thead style="background-color: lightblue">
             <tr>
               <th class="nomor">No.</th>
               <th>Keahlian</th>
-              <th>Tingkat</th>
+              <th>Level</th>
             </tr>
           </thead>
           <tbody>
@@ -60,33 +68,113 @@
             <tr>
               <td class="nomor">2.</td>
               <td>C Programming</td>
-              <td class="tingkat"><i>Intermediate</i></td>
+              <td class="tingkat"><i>high-intermediate</i></td>
             </tr>
             <tr>
               <td class="nomor">3.</td>
               <td>Python Programming</td>
-              <td class="tingkat"><i>Intermediate</i></td>
+              <td class="tingkat"><i>high-intermediate</i></td>
             </tr>
           </tbody>
         </table>
       </section>
+      <!-- Part 4 Jadwal Harian -->
+      <section>
+        <h3>Jadwal Ngoding Harian</h3>
+        <table border="1">
+          <thead>
+            <tr>
+              <th rowspan="2">Waktu</th>
+              <th colspan="7">Hari</th>
+            </tr>
+            <tr>
+              <th>Senin</th>
+              <th>Selasa</th>
+              <th>Rabu</th>
+              <th>Kamis</th>
+              <th>Jumat</th>
+              <th>Sabtu</th>
+              <th>Minggu</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Pagi</td>
+              <td class="checklist">&#9989;</td>
+              <td class="checklist">&#9989;</td>
+              <td class="checklist">&#9989;</td>
+              <td class="checklist">&#9989;</td>
+              <td class="checklist">&#9989;</td>
+              <td class="checklist">&#10060;</td>
+              <td class="checklist">&#9989;</td>
+            </tr>
+            <tr>
+              <td>Siang</td>
+              <td class="checklist">&#9989;</td>
+              <td class="checklist">&#10060;</td>
+              <td class="checklist">&#10060;</td>
+              <td class="checklist">&#10060;</td>
+              <td class="checklist">&#10060;</td>
+              <td class="checklist">&#10060;</td>
+              <td class="checklist">&#9989;</td>
+            </tr>
+            <tr>
+              <td>Sore</td>
+              <td class="checklist">&#9989;</td>
+              <td class="checklist">&#10060;</td>
+              <td class="checklist">&#10060;</td>
+              <td class="checklist">&#9989;</td>
+              <td class="checklist">&#10060;</td>
+              <td class="checklist">&#10060;</td>
+              <td class="checklist">&#9989;</td>
+            </tr>
+            <tr>
+              <td>Malam</td>
+              <td class="checklist">&#9989;</td>
+              <td class="checklist">&#9989;</td>
+              <td class="checklist">&#9989;</td>
+              <td class="checklist">&#9989;</td>
+              <td class="checklist">&#9989;</td>
+              <td class="checklist">&#9989;</td>
+              <td class="checklist">&#9989;</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+      <!-- Part 5 Form -->
       <section>
         <h3>Form</h3>
-        <form action="">
-          <label for="email">Email:</label>
-          <input type="email" />
-          <br />
-          <br />
-          <label for="tujuan_kontak">Tujuan Kontak:</label>
-          <select name="" id="tujuan_kontak">
-            <option value="">-- Pilih --</option>
-            <option value="">Pertanyaan Umum</option>
-            <option value="">Kerja Sama</option>
-            <option value="">Umpan Balik</option>
-          </select>
-          <br />
-          <br />
-          <button type="submit">Submit</button>
+        <form action="" id="box_form">
+          <table>
+            <tbody>
+              <tr>
+                <td><label for="email">Email</label></td>
+                <td><input type="email" /></td>
+              </tr>
+              <tr>
+                <td><label for="tujuan_kontak">Tujuan Kontak</label></td>
+                <td>
+                  <select name="" id="tujuan_kontak">
+                    <option value="">-- Pilih --</option>
+                    <option value="">Pertanyaan Umum</option>
+                    <option value="">Kerja Sama</option>
+                    <option value="">Umpan Balik</option>
+                  </select>
+                </td>
+              </tr>
+              <tr>
+                <td></td>
+              </tr>
+              <tr>
+                <td></td>
+              </tr>
+              <tr>
+                <td colspan="2" style="text-align: right">
+                  <button type="submit">Submit</button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
         </form>
       </section>
     </main>
