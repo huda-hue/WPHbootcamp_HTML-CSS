@@ -1,0 +1,116 @@
+/* flex box : flexible box layout (mengatur tata letak elemen dalam kontainer) */
+
+/* 1 dimensi */
+.flex-container {
+  display: flex;
+  /* ngasih jarak tiap box */
+  /* gap: 20px; */
+  /* flex-direction: columm; */
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.box {
+  width: 50px;
+  height: 50px;
+  background: #000;
+  color: white;
+  /* untuk mentengahkan item */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* flex: 1 1 calc(33.333% - 10px); */
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: calc(33.333%-10px); /* akan jadi dua baris */
+  /* flex-basis: calc(33.333%-10px); (akan jadi 1 baris semua) */
+}
+
+/*  */
+/*  */
+/* pemisah aja */
+.divider {
+  margin: 100px 0;
+}
+
+/*  */
+/*  */
+/* grid container (yg block2 warna hitam di posisi tengah secara vertikal) */
+.grid-container {
+  display: grid;
+  grid-template-columns: 70px 70px 70px 70px 70px 70px;
+  /* grid-template-colums: repeat(3, 1fr); */
+  /* grid-template-roes: 50px 100px 75px; */
+  /* grid-template-rows: repeat(3, 1fr); */
+  /* gap: 20px (biasanya di flexbox bukan di grid */
+}
+.grid-container1 {
+  display: grid;
+  grid-template-rows: 70px 70px 70px 70px 70px 70px;
+}
+.grid-container2 {
+  display: grid;
+  grid-template-columns: 70px 70px 70px;
+}
+.grid-box-1 {
+  display: grid;
+  grid-template-rows: 70px 70px 70px;
+}
+.grid-box-2 {
+  display: grid;
+  grid-template-rows: 70px 70px 70px;
+}
+
+
+.grid-box {
+  width: 50px;
+  height: 50px;
+  background: #000;
+  color: white;
+  /* berikut ini buat menengahkan elemen box */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/*  */
+/*  */
+/* grid areas (yg muncul warna-warna) */
+.grid-areas {
+  display: grid;
+  grid-template-areas:
+    "header header header"
+    "sidebar content content"
+    "footer footer footer";
+}
+.header {
+  grid-area: header;
+  background-color: lightblue;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.sidebar {
+  grid-area: sidebar;
+  background-color: coral;
+  height: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.content {
+  grid-area: content;
+  background-color: lightgreen;
+  height: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.footer {
+  grid-area: footer;
+  background-color: green;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

@@ -1,0 +1,17 @@
+/* object fit */
+
+.html-logo {
+  width: 300px;
+  height: 100px;
+  object-fit: cover;
+  object-position: bottom;
+}
+
+/* aspect ratio */
+/* .html-logo {
+  width: 100px;
+  aspect-ratio: 1 / 2; /* 1 lebar, 2 tinggi
+} */
+
+/* css reset : me */
+/* css normalize :  */

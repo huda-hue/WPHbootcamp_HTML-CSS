@@ -1,0 +1,29 @@
+/* first: mobile ui, as default */
+body {
+  background-color: yellow;
+}
+a {
+  color: white;
+}
+
+/* tablet ui */
+/* min-width: 768px --> minimal width agar berubah adalah 768px */
+@media (min-width: 768px) {
+  body {
+    background-color: red;
+  }
+  a {
+    color: blue;
+  }
+}
+
+/* desktop ui */
+/* min-width: 900px --> minimal width agar berubah adalah 900px */
+@media (min-width: 900px) {
+  body {
+    background-color: green;
+  }
+  a {
+    color: yellow;
+  }
+}

@@ -1,0 +1,28 @@
+/* margin dan padding punya beberapa value  */
+/* 1 value => semua atas kanan kiri bawah sama */
+/* 2 value => atas & bawah + kiri & kanan */
+/* 3 value => atas + kiri & kanan + bawah */
+/* 4 value => atas + kanan + bawah + kiri */
+
+/* margin: jarak antar elemen di luar border */
+/* padding: jarak antar elemen content dengan border */
+
+.title1 {
+  /* display: inline-block; */
+  margin: 10px;
+  border: 1px solid white;
+  padding: 20px;
+}
+
+.title2 {
+  display: inline-block;
+  margin: 10px;
+  border: 10px solid white;
+  padding: 20px;
+}
+
+/* box-sizing & border-box : properti css yang menghitung ukuran elemen */
+body {
+  box-sizing: content-box;
+}
+

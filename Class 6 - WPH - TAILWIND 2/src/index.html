@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tailwind part 2</title>
+    <link rel="stylesheet" href="./css/output.css" />
+  </head>
+  <body class="dark:bg-gray-900">
+    <h1 class="text-red-500">Hello World!</h1>
+    <!-- Pseudo class : hover, focus, active, disabled, checked -->
+    <!-- "hover" -->
+    <button class="bg-red-400 p-4 hover:bg-blue-400 hover:font-bold">
+      Submit1
+    </button>
+    <br /><br />
+    <!-- "disabled" -->
+    <button class="btn2" disabled>Submit2</button>
+    <br /><br />
+    <!-- plugin forms -->
+    <!-- tailwind forms -->
+    <input type="text" class="input1" placeholder="Masukkan nama anda" />
+    <br /><br />
+    <!-- layer utilities berupa rotation -->
+    <div class="w-11 h-11 bg-violet-500 rotate-15"></div>
+    <br /><br />
+    <!-- layer utilities mix beberapa transforms -->
+    <div class="w-11 h-11 bg-violet-700 geserDilatasi"></div>
+
+    <!-- Toggle dark mode -->
+    <br /><br />
+    <button id="theme-toggle" class="btn2">toggle dark mode</button>
+
+    <br /><br />
+    <!-- components -->
+    <button class="BTN hover:cursor-pointer p-4">submit here</button>
+    <br /><br />
+    <!-- layout majalah -->
+    <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-4">
+      <div class="col-span-1"></div>
+    </div>
+    <!-- subgrid -->
+
+    <!-- Javascript untuk toggle dark mode -->
+    <script>
+      // cek preferensi yang tersimpan
+      if (localStorage.getItem("theme") === "dark") {
+        document.documentElement.classList.add("dark");
+      } else if (localStorage.getItem("theme") === "light") {
+        document.documentElement.classList.remove("dark");
+      } else if (window.matchMedia("(prefers-color-scheme:dark)").matches) {
+        document.documentElement.classList.add("dark");
+      }
+
+      // Toggle dark mode dan simpan preferensi
+      document.getElementById("theme-toggle").addEventListener("click", () => {
+        document.documentElement.classList.toggle("dark");
+        if (document.documentElement.classList.contains("dark")) {
+          localStorage.setItem("theme", "dark");
+        } else {
+          localStorage.setItem("theme", "light");
+        }
+      });
+    </script>
+  </body>
+</html>

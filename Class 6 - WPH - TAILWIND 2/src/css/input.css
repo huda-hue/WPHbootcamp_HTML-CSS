@@ -1,0 +1,35 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/forms"; /* semi colon ini sangat penting & */
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+.btn2 {
+  @apply bg-red-500 hover:bg-red-400 disabled:bg-gray-300  disabled:cursor-default;
+}
+
+.input1 {
+  @apply w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500;
+}
+
+/* ini digunakan saat kita ingin membutuhkan suatu utility yang lebih advanced.
+    mungkin terdiri atas beberapa properti css */
+@layer utilities {
+  .rotate-15 {
+    transform: rotate(15deg);
+  }
+  .geserDilatasi {
+    transform: translateX(30px);
+    transform: scale(2);
+  }
+}
+
+@theme {
+  --color-white: #ffffff;
+}
+
+@layer components {
+  .BTN {
+    @apply bg-red-500 hover:bg-red-400 disabled:bg-gray-300  disabled:cursor-default;
+    color: var(--color-white);
+  }
+}

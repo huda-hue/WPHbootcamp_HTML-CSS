@@ -1,0 +1,29 @@
+
+
+value number:
+- px
+- em
+(ukuran font element)
+- rem
+(root element)
+(ukuran font elemen root)
+- %
+- vh & vw
+(viewport-height & viewport-width)
+test ke browser ukuran layar browser kita ---> ketik "what's my viewport"
+100vw = maximum width layar browser
+100vh = maximum height layar browser
+- dvh & dvw
+(dynamic viewport-height & dynamic viewport-width)
+*khusus dipake di HP
+
+
+cek info gradasi warna di browser ---> ketik "color wheel (canva)"
+
+Apa saja yang dipelajari di class - 3:
+1. Mengenal css, posisi penulisan css
+2. latihan penggunaan properti : color, background-color, font-size, font-family, font-style, font-weight
+3. latihan penggunaan atribut html : class, id
+4. penggunaan font default, font eksternal (by embeded code, by download font)
+5. penggunaan "!important" terkait pada urutan prioritas bahwa urutan prioritas css:
+inline css > id > class > selector. Tetapi semua itu bisa di-breakthrough menggunakan "!important"

@@ -1,0 +1,44 @@
+@font-face {
+  font-family: "x";
+  src: url(../assets/fonts/Roboto-VariableFont_wght.ttf);
+}
+
+p {
+  color: blue;
+}
+
+.highlight {
+  color: green;
+}
+
+#judul {
+  color: red;
+}
+
+#roboto-font {
+  font-family: "x";
+  /* color blue (HSL/Hue-Saturation-Lightness) */
+  color: hsl(250, 100%, 50%);
+  /* text-transform : mengubah ukuran font (uppercase, lowercase, none, capitalize/huruf depan doang yang upper) */
+  text-transform: uppercase;
+}
+
+#content-box {
+  height: 200px;
+  width: 200px;
+  padding: 20px;
+  border: 5px;
+  background-color: blue;
+  color: white;
+  box-sizing: content-box;
+}
+
+#border-box {
+  height: 200px;
+  width: 200px;
+  padding: 20px;
+  border: 5px;
+  background-color: blue;
+  color: white;
+  box-sizing: border-box;
+}

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Class 3 - css part 1</title>
+
+    <style>
+      .text-class {
+        color: green;
+      }
+      .bold {
+        font-weight: 900; /* ketebalan font */
+        font-style: italic;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      }
+      #text-id {
+        color: cyan;
+        font-family: "Dancing Script";
+        line-height: 100px; /* increase/decrease height of spasi vertikal kalimat */
+        letter-spacing: 10px; /* increase/decrease spacing between characters */
+        text-transform: capitalize; /* kapital di huruf pertama tiap kata */
+        /* text-transform: uppercase; (kapital semua) */
+        /* text-transform: lowercase; (kecil semua hurufnya) */
+        text-decoration: line-through; /* dicoret */
+        /* text-decoration: underline; (digarisbawahi) */
+        text-align: right;
+      }
+    </style>
+
+    <!-- external css -->
+    <link rel="stylesheet" href="./css/index.css" />
+    <link rel="stylesheet" href="./css/background.css" />
+
+    <!-- embed font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- ada 3 cara css berinteraksi dengan html -->
+    <!-- 1. inline css (styling prioritas (spesifik)) -->
+    <p style="color: red">hello world with inline css</p>
+    <!-- 2. internal css (cek di head) -->
+    <!-- bisa pakai "class -> . " "id -> # " -->
+    <!-- class bisa dipake untuk banyak tag -->
+    <!-- id (identifier specific element) hanya cuma buat satu tag aja -->
+    <p class="text-class bold">hello world with internal css and class</p>
+    <!-- untuk class: ketika ditambah "bold" style dari "text-class" dan "bold" akan merge -->
+    <!-- class bisa numpuk banyak style -->
+    <p id="text-id">hello world with internal css and id</p>
+    <!-- untuk id: ketika ditambah "bold" style dari "text-id" akan hilang dan tertutupi oleh "bold" -->
+    <a href="html/order.html">menuju order html</a>
+    <p class="playwrite-font">lorem ipsum</p>
+    <a href="html/display.html">menuju display html</a>
+    <br /><br />
+    <a href="html/box-model.html">menuju box model html</a>
+  </body>
+</html>

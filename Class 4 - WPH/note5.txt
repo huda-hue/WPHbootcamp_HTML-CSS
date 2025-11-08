@@ -1,0 +1,9 @@
+reset.css : reset style default browser. Contohnya, reset <html>...</html>
+            setiap browser memiliki style default
+
+Normalize.css : bertujuan untuk membuat
+                style default browser lebih konsisten.
+
+style layout : ada dua yaitu, "flex" dan "grid"
+
+*kalo mau gunain "justify-content" dan "align-items" harus "display flex" dulu.

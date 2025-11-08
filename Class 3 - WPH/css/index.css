@@ -1,0 +1,22 @@
+/* ctrl <space> : untuk melihat semua properti css */
+
+@font-face {
+  font-family: "Playwrite"; /* nama font-family boleh terserah, gak harus sama dengan nama aslinya */
+  src: url(../assets/fonts/PlaywriteAUTAS-VariableFont_wght.ttf);
+}
+
+* {
+  /* ini disebut "universal selector */
+  font-size: 30px;
+}
+
+body {
+  background-color: rgb(59, 45, 45); /* warna latar belakang web "dark mode" */
+}
+
+.playwrite-font {
+  /* nama font-family di sini = nama font-family di @font-face */
+  font-family: "Playwrite";
+  color: rgba(233, 59, 16, 0.5);
+  /* rgba --> 'a' merujuk pada transparansi */
+}

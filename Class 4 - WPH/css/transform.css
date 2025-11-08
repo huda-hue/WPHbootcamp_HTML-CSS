@@ -1,0 +1,17 @@
+.container {
+  width: 100px;
+  height: 100px;
+  background-color: lightblue;
+  /* transform: translate(100px, -30px); */
+  /* >>ke kanan 100px ke atas 30px */
+  /* transform: translate(100px, 30px); */
+  /* >>ke kanan 100px ke bawah 30px */
+  /* transform: scale(1.5); */
+  /* >>menjadi lebih besar 1.5 kali */
+  /* transform: rotate(45deg); */
+  /* >>rotasi 45 derajat ke kanan */
+  /* transform: skew(10deg, 10deg); */
+  /* >>membuat menjadi jajar genjang */
+  transform: matrix(1, 0.2, 0.2, 1, 50, 20);
+  /* matrix(scale x, skew y, skew x, scale y, translate x, translate y) */
+}

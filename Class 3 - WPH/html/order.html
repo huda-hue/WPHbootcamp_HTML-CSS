@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Cascade Example</title>
+    <style>
+      p {
+        color: blue;
+      }
+      p {
+        color: red;
+      }
+      .text {
+        color: green !important;
+      }
+      #text-id {
+        color: yellow;
+      }
+    </style>
+  </head>
+  <body>
+    <p class="text" id="text-id" style="color: turquoise">
+      This text will be colored green because of "!important".
+    </p>
+    <!-- order style css yang akan dieksekusi -->
+    <!-- 1. inline -->
+    <!-- 2. id -->
+    <!-- 3. class -->
+    <!-- 4. selector -->
+    <!-- Tapi kita bisa nge-"breakthrough" order tersebut dengan perintah "!important" setelah value-->
+
+    <!-- Keunggulan "inline css": ringkas, prioritas, simple, cocok untuk 1 / 2 style aja -->
+    <!-- Kekurangan "inline css": kotor di code, kalo butuh banyak style -->
+
+    <!-- Keunggulan "internal css": gampang koordinir -->
+    <!-- Kekurangan "internal css": kotor di code, untuk data yang banyak -->
+
+    <!-- 1 halaman web itu rata-rata bisa ratusan halaman, bayangin aja sebanyak itu barisnya terdiri atas html dan css -->
+
+    <!-- Keunggulan "external css": gampang koordinir, bisa untuk banyak style, rapi, pembagian ruangnya adil -->
+    <!-- Kekurangan "external css": error link -->
+    <!-- cara cek link css sudah benar: kursor diarahkan ke link, lalu tahan "ctrl" kemudian klik linknya -->
+  </body>
+</html>
